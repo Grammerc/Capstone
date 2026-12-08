@@ -41,3 +41,9 @@ example
 # generated native folders
 /ios
 /android
+
+# ESP32 firmware secrets (Wi-Fi, MQTT, AWS IoT certs) - never commit
+secrets.h
+**/secrets.h
+*.pem.crt
+*.pem.key
